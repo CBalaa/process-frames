@@ -1,0 +1,2 @@
+"""Lattice occupancy tracking package."""
+

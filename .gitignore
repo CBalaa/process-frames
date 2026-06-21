@@ -1,0 +1,21 @@
+.venv/
+.gradio/
+.tmp/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Input datasets and generated analysis output
+movie1-0710/
+output_movie1_0710/
+
+# Large local media/archive files
+*.mp4
+*.tif
+*.tiff
+*.zip
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
